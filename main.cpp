@@ -4,29 +4,7 @@
 #include <cstdlib>
 #include <ctime>
 
-class Ship {
-private:
-    int length;
-    int hits;
-
-public:
-    Ship(int shipLength) {
-        length = shipLength;
-        hits = 0;
-    }
-
-    int getLength() const {
-        return length;
-    }
-
-    void registerHit() {
-        hits++;
-    }
-
-    bool isSunk() const {
-        return hits == length;
-    }
-};
+#include "Ship.h"
 
 class Board {
 public:
