@@ -8,28 +8,7 @@
 
 #include "Board.h"
 
-class Player {
-private:
-    std::string name;
-    Board board;
-
-public:
-    Player(const std::string& playerName) {
-        name = playerName;
-    }
-
-    std::string getName() const {
-        return name;
-    }
-
-    void setName(const std::string& playerName) {
-        name = playerName;
-    }
-
-    Board& getBoard() {
-        return board;
-    }
-};
+#include "Player.h"
 
 class Game {
 private:
